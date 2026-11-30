@@ -19,7 +19,7 @@
 <script setup>
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
-import { currentUser, updateProfile, logout } from 'src/services/auth';
+import { currentUser, updateProfile, logout } from '/src/services/auth.js';
 const router = useRouter();
 const ime = ref(currentUser.value?.ime || '');
 const prezime = ref(currentUser.value?.prezime || '');
