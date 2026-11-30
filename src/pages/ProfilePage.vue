@@ -2,6 +2,9 @@
   <q-page class="q-pa-lg" v-if="currentUser">
     <div class="text-h5 q-mb-sm">Korisnički profil</div>
     <p>Prijavljeni ste kao: {{ currentUser.ime }} {{ currentUser.prezime }}</p>
+    
+    <p>Dobro došli, {{  currentUser.ime }}!</p>
+    <p>{{ currentUser.email }}</p>
     <q-form @submit="spremi" class="q-gutter-md" style="max-width: 420px">
       <q-input v-model="ime" label="Ime" outlined
         :rules="[v => !!v.trim() || 'Unesite ime']" />
