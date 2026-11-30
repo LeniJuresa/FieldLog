@@ -1,4 +1,4 @@
-import { currentUser } from 'src/services/auth';
+import { currentUser } from '../services/auth.js'; //ovo je promjena Šimac
 import { defineRouter } from '#q-app'
 import {
   createMemoryHistory,
